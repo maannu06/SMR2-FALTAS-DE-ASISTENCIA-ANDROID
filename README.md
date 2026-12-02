@@ -6,7 +6,8 @@ Versión para móvil Android de la app de Windows [SMR2º FALTAS DE ASISTENCIA](
 
 ## Descargar e instalar (sin Android Studio)
 
-1. En el móvil, descarga [`apk/FaltasSMR-1.1.1.apk`](apk/FaltasSMR-1.1.1.apk) (pulsa el archivo y luego el botón de descarga ⬇).
+1. En el móvil, descarga **[FaltasSMR-1.1.1.apk](https://github.com/maannu06/SMR2-FALTAS-DE-ASISTENCIA-ANDROID/releases/latest/download/FaltasSMR-1.1.1.apk)** (desde la sección *Releases*).
+   Si el navegador lo guarda como `.bin`, cámbiale el nombre a `.apk` antes de abrirlo.
 2. Ábrelo desde las descargas del móvil.
 3. Si dice que no puede instalar apps de esa fuente: **Ajustes → Permitir de esta fuente**, y vuelve atrás.
 4. Pulsa **Instalar**. Si sale el aviso de Play Protect o de seguridad del móvil, pulsa **Instalar de todos modos**
